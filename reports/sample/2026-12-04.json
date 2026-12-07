@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "error": null,
+  "issues": [],
+  "stats": {
+    "model_turns": 3,
+    "tool_calls": 6,
+    "tool_errors": 0,
+    "repairs": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "seconds": 0.01
+  },
+  "report": {
+    "headline": "Daily brief for 5 of 5 symbols.",
+    "overview": "Best performer MSFT (+2.86%), weakest NVDA (-4.81%).",
+    "symbols": [
+      {
+        "symbol": "AAPL",
+        "summary": "AAPL fell 2.22% to close at 234.28. Over 20 sessions it moved -0.21%. Latest headline from Wire A: \"Analysts lift price targets after strong holiday-quarter checks\".",
+        "key_figures": [
+          {
+            "metric": "close",
+            "value": 234.28
+          },
+          {
+            "metric": "change_pct",
+            "value": -2.22
+          }
+        ],
+        "news_ids": [
+          "aapl-1"
+        ],
+        "watch": "Whether the move holds into the next session."
+      },
+      {
+        "symbol": "MSFT",
+        "summary": "MSFT rose 2.86% to close at 431.17. Over 20 sessions it moved -2.19%. Latest headline from Wire A: \"Cloud growth seen moderating as capacity comes online\".",
+        "key_figures": [
+          {
+            "metric": "close",
+            "value": 431.17
+          },
+          {
+            "metric": "change_pct",
+            "value": 2.86
+          }
+        ],
+        "news_ids": [
+          "msft-1"
+        ],
+        "watch": "Whether the move holds into the next session."
+      },
+      {
+        "symbol": "NVDA",
+        "summary": "NVDA fell 4.81% to close at 95.64. Over 20 sessions it moved -27.81%. Latest headline from Wire B: \"Data-center orders remain backlogged, channel checks suggest\".",
+        "key_figures": [
+          {
+            "metric": "close",
+            "value": 95.64
+          },
+          {
+            "metric": "change_pct",
+            "value": -4.81
+          }
+        ],
+        "news_ids": [
+          "nvda-1"
+        ],
+        "watch": "Whether the move holds into the next session."
+      },
+      {
+        "symbol": "TSLA",
+        "summary": "TSLA fell 1.60% to close at 321.66. Over 20 sessions it moved -19.74%. Latest headline from Wire A: \"Delivery estimates trimmed for the fourth quarter\".",
+        "key_figures": [
+          {
+            "metric": "close",
+            "value": 321.66
+          },
+          {
+            "metric": "change_pct",
+            "value": -1.6
+          }
+        ],
+        "news_ids": [
+          "tsla-1"
+        ],
+        "watch": "Whether the move holds into the next session."
+      },
+      {
+        "symbol": "JPM",
+        "summary": "JPM rose 0.85% to close at 246.09. Over 20 sessions it moved +6.69%.",
+        "key_figures": [
+          {
+            "metric": "close",
+            "value": 246.09
+          },
+          {
+            "metric": "change_pct",
+            "value": 0.85
+          }
+        ],
+        "news_ids": [],
+        "watch": "Whether the move holds into the next session."
+      }
+    ],
+    "unavailable": []
+  }
+}

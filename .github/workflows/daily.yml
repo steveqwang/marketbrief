@@ -1,0 +1,48 @@
+name: daily-brief
+
+# Weekdays after the US close. Uses live data and Claude when ANTHROPIC_API_KEY is set,
+# otherwise the deterministic baseline, so the pipeline still runs end to end.
+on:
+  schedule:
+    - cron: "37 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-brief
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Write brief
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          model=baseline
+          if [ -n "$ANTHROPIC_API_KEY" ]; then model=claude; fi
+          marketbrief run --provider live --model "$model" --out reports/live --audit /tmp/audit.jsonl
+      - name: Upload audit log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-${{ github.run_id }}
+          path: /tmp/audit.jsonl
+          if-no-files-found: ignore
+      - name: Commit brief
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/live
+          git diff --cached --quiet || git commit -m "brief: $(date -u +%F)"
+          git push
