@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "error": null,
+  "issues": [],
+  "stats": {
+    "model_turns": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "repairs": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "seconds": 0.78
+  },
+  "report": {
+    "headline": "Daily brief for 0 of 5 symbols.",
+    "overview": "No market data was available.",
+    "symbols": [],
+    "unavailable": [
+      {
+        "symbol": "AAPL",
+        "reason": "unknown symbol 'AAPL'"
+      },
+      {
+        "symbol": "MSFT",
+        "reason": "unknown symbol 'MSFT'"
+      },
+      {
+        "symbol": "NVDA",
+        "reason": "unknown symbol 'NVDA'"
+      },
+      {
+        "symbol": "TSLA",
+        "reason": "unknown symbol 'TSLA'"
+      },
+      {
+        "symbol": "JPM",
+        "reason": "unknown symbol 'JPM'"
+      }
+    ]
+  }
+}
